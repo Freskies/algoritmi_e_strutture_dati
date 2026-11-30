@@ -3,4 +3,7 @@ project(uni)
 
 set(CMAKE_CXX_STANDARD 26)
 
-add_executable(uni main.cpp)
+add_executable(minmax_multifile
+        minmax_multifile/main.cpp
+        minmax_multifile/statistiche.cpp
+)
