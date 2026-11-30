@@ -12,10 +12,6 @@ int main() {
 	}
 
 	std::cout << "count=" << values.size();
-
-	if (!values.empty()) {
-		const auto [min, max] = find_min_max(values);
-		std::cout << " max=" << max;
-		std::cout << " min=" << min;
-	}
+	if (const auto extremes = find_min_max(values); extremes.has_value())
+		std::cout << " max=" << extremes->max << " min=" << extremes->min;
 }
