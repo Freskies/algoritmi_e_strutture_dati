@@ -4,14 +4,9 @@
 #include "statistics.hpp"
 
 int main() {
-	std::vector<int> values;
-
-	int value{};
-	while (std::cin >> value) {
-		values.push_back(value);
-	}
-
-	std::cout << "count=" << values.size();
-	if (const auto extremes = find_min_max(values); extremes.has_value())
-		std::cout << " max=" << extremes->max << " min=" << extremes->min;
+	const auto values = read_values(std::cin);
+	//print_summary(std::cout, values.size(), find_min_max(values));
+	const auto total = values.size();
+	const auto result = find_min_max(values);
+	print_summary(std::cout, total, result);
 }
