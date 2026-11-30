@@ -1,4 +1,4 @@
-#include "statistiche.hpp"
+#include "statistics.hpp"
 
 std::optional<MinMax> find_min_max(const std::vector<int> &values) {
 	if (values.empty()) return std::nullopt;

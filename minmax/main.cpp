@@ -1,7 +1,7 @@
 #include <iostream>
 #include <vector>
 
-#include "statistiche.hpp"
+#include "statistics.hpp"
 
 int main() {
 	std::vector<int> values;

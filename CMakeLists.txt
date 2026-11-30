@@ -3,7 +3,12 @@ project(uni)
 
 set(CMAKE_CXX_STANDARD 26)
 
-add_executable(minmax_multifile
-        minmax_multifile/main.cpp
-        minmax_multifile/statistiche.cpp
+add_executable(minmax
+        minmax/main.cpp
+        minmax/statistics.cpp
+)
+
+add_executable(linear_search
+        linear_search/main.cpp
+        linear_search/linear_search.cpp
 )
