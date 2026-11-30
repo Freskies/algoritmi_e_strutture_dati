@@ -14,8 +14,7 @@ int main() {
 	std::cout << "count=" << values.size();
 
 	if (!values.empty()) {
-		int min, max;
-		min_max_values(values, min, max);
+		const auto [min, max] = find_min_max(values);
 		std::cout << " max=" << max;
 		std::cout << " min=" << min;
 	}

@@ -1,10 +1,10 @@
 #include "statistiche.hpp"
 
-void min_max_values(const std::vector<int> &values, int &min, int &max) {
-	min = values.front();
-	max = values.front();
+MinMax find_min_max(const std::vector<int> &values) {
+	MinMax extremes = {.min = values.front(), .max = values.front()};
 	for (const int &number: values) {
-		if (number > max) max = number;
-		else if (number < min) min = number;
+		if (number > extremes.max) extremes.max = number;
+		else if (number < extremes.min) extremes.min = number;
 	}
+	return extremes;
 }

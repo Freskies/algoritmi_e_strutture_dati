@@ -1,4 +1,9 @@
 #pragma once
 #include <vector>
 
-void min_max_values(const std::vector<int>& values, int& min, int& max);
+struct MinMax {
+	int min;
+	int max;
+};
+
+MinMax find_min_max(const std::vector<int>& values);
