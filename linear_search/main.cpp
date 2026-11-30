@@ -3,6 +3,8 @@
 
 #include "linear_search.hpp"
 
+// Linear Search: [O(1), O(n)]
+
 int main() {
 	const std::vector values = {2, 7, 3, 11, 3};
 	std::cout << "search for 8: ";
